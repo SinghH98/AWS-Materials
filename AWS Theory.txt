@@ -1,0 +1,294 @@
+Theory - 1
+
+	1. What is Cloud Computing? On-demand delivery of IT resources and applications through the internet with pay-as-you-go pricing.
+	2. To create the Load Balancer we need to create the: Security Group, Target Group and add the resources in the target group.
+	3. Cloud Formation in AWS is Infrastructure as a code (Iac) service.
+	4. Terraform is a IAC service, but it supports multi-cloud architecture in industries.
+	5. JSON and YAML is the two language used by cloud formation.
+	6. Resources is the mandatory thing for the cloud formation stack.
+	7. Drift Detection is a feature that shows that if any changes in the Resources outside the cloud formation stack, this helps us to synchronize the resources with the cloud formation.
+	8. AMI ID differs from region to region.
+	9. Can root users be restricted in AWS? Ans : Root user can't be restricted in single account architecture but it is restricted in multi-account architecture.
+	10. At a time we can assign 8 MFA devices across one AWS account.
+	11. Virtualization: It’s a virtual representation of the servers, storage, compute and other resources, etc.
+	12. XEN is a type 1 hypervisor, which creates logical pool of resources that is used by virtual machines. & it's an open-source hypervisor.
+	13. Fundamental components require to run any application : Storage, Compute, Network, and Databases.
+	14. EC2 : Elastic Compute Cloud : Virtual Machines in AWS. Identifier for EC2 is an instance.
+	15. EC2 provides an On-demand scalable compute capacity in AWS. 
+	16. EC2 is a regional service.
+	17. AMI: Preconfigured template for the instance.
+	18. AMI doesn’t contain information about the security groups.
+	19. A key pair, a combination of the public key and the private key, is used to log into the EC2 instances securely.
+	20. The Key Pair is region-specific.
+	21. Nginx and Apache are the servers which is used to run the web applications. Nginx is an event-driven process means it can handle multiple requests within a single thread. While Apache is a driven process means it can handle one request in one thread.
+	22. There is the Status check which is 2/2 checks passed. i) System reachability check passed ii) instance reachability check passed.
+	23. System reachability check passed: checks whether the system is reachable or not.
+	24. Instance reachability check passed: checks instance's operating system is accepting traffic or not.
+	25. The IIS server is used to launch web applications on Windows.
+	26. By using the cloud formation service, we can code the entire infrastructure.
+	27. Amazon Machine Image (AMI) is a template that contains the basic configuration information to launch an instance.
+	28. Custom Image is referred to as an AMI which contains all the pre-installed configuration within it. 
+	29. We can create a custom image from an existing EC2 instance in which all the installation is done.
+	30. Snapshot is like an incremental backup of the storage that is attached to the EC2 instance.
+	31. Through tags we can filter or differentiate the resources better.
+	32. To connect the instance with EC2 instance Connect, the pre-requisite is that the SSH should be enabled from anywhere during the launching of the instance.
+	33. Check that the AMI status is 'Available' before deleting the instance or carrying out other actions related to this AMI.
+	34. The regions are the geographical locations where the data centres of AWS is present. And in these data centres there are availability zones present.
+	35. Security group is stateful in nature. Whatever changes we are going to do in the inbound rule, all is going to reflect in the outbound rule also.
+	36. Network access control list (NACL) is stateless in nature.
+	37. For Ubuntu based EC2 instance the user name will be ubuntu itself, while for Amazon Linux the user name will be ec2-user.
+	38. Elastic Load Balancer is a feature in AWS which can help to distribute the load to the backend servers.
+	39. Application Load balancer is used for the HTTP or HTTPS traffic.
+	40. Target group is a group which is serving the load to the targets inside it.
+	41. HTTPS is a secure version of HTTP and it’s required a valid SSL TSL certificate.
+	42. Load Balancer keep on checking the health of the targets within the target groups & didn't send the traffics to the unhealthy targets.
+	43. Scalability : Meeting the change in demand or meeting the change in unpredictable traffic.
+	44. Horizontal Scaling :- Change in count, Scale out : Increasing the count & Scale In : decreasing the count.
+	45. Vertical Scaling :- Change in Size, Scale up : Increasing the size & Scale down : decreasing the size.
+	46. Autoscaling means meeting the change in demand automatically & autoscaling deals with Horizontal scaling.
+	47. We create the Autoscaling group to achieve autoscaling, which creates the EC2 instances automatically.
+	48. Keywords related to Autoscaling: Launch Template, Group Size, Policies.
+	49. Autoscaling Policies : Dynamic Scaling, Predictive Scaling, Scheduled Scaling.
+	50. Dynamic Scaling : Simple Scaling, Step Scaling, Target Tracking.
+	51. Metadata is used to access the metadata of EC2 instances.
+	52. ap-south-1c does not use t2.micro.
+	53. Data is a collection of raw elements of discrete values that will be converted into useful information when it is ready to give some business values.
+	54. For S3, the identifier is bucket. A bucket is a repository or a container. Bucket is a globally unique name.
+	55. The owner has by default access to the bucket that he or she is creating.
+	56. By default the public level settings are blocked for the bucket. We need to turned it off to manage the access at public level.
+	57. Once blocked public level settings are turned off, we can create the policy to grant the access at objects & bucket level.
+	58. Route 53 is a cloud DNS service. It's a platform where we can register the domain & it can convert the IP address to a domain name.
+	59. Route 53 is the DNS port. Identity of the server. 
+	60. DNS is for Domain Name System, which provides an identity to a server. A domain name provides identity to the server.
+	61. A domain name basically converts the IP address to the domain name.
+	62. VPC: It’s a networking service. It provides a logically isolated virtual networking service in AWS. VPC is a regional service.
+	63. A VPC cannot spans across multiple region. But a VPC can spans across multiple availability zones within a region.
+	64. IP: Internet Protocol. Which is used for communication over the network.
+	65. It has two protocols, one is IPv4 & IPv6.
+	66. IPv4 is a 32-bit address & contains the numerical value.
+	67. IPv6 is 128 bit address & contain the alpha numeric value.
+	68. Elastic IP address is a static IP address. Static IP address is not change when we start and stop the server.
+	69. When we start and stop any EC2 instances, the public IP address has been changes.
+	70. To fix this, we create the elastic IP address and register it with the instance. So that public IP address could not be changed.
+	71. CIDR : Classless inter domain routing. It’s a method of assigning an IP address. 
+	72. Formula to calculate the number of IP addresses in CIDR block: 2^(32 - netmask). 
+	73. example : CIDR Block --> [10.0.0.0/24], Here netmask is 24. So number of IP address could be generated in this CIDR is 2^(32-24) = 256.
+	74. Calculated the number of IP address that generated for different CIDR blocks for IPv4.
+	75. At the time of account creation in AWS, the AWS creates a default VPC in every region of our AWS account.
+	76. We need to create partition in between Public and Private resources. Because public resources required direct access over the internet. 
+	77. And Private resources is access internally.
+	78. Subnet gives the logical partition in the VPC. Basically, it’s a subset of VPC. Subnets are a subset of the VPC CIDR block. 
+	79. Logical partition is basically a boundary between public and private resources.
+	80. Subnet is of two types. Public subnet & private subnet. In Public subnet those resources reside which direct access over the internet. 
+	81. In private…
+	82. One subnet belongs to one availability zone at a time. But there could be one or more subnet inside an availability zones.
+	83. Two subnets can't have overlapping CIDR block, means the IP address should not be overlap with each other. 
+	84. Each subnet has 5 IP addresses reserved.
+	85. CIDR is a method for allocating IP address. 5 Ips are reserved in aws while creating subnet. like for broadcasting, networking etc.
+	86. The Route Table in a VPC defines routes. Every VPC comes up with a main route table. Each subnet will have a route table attached to it.
+	87. A VPC come up with a route table know as main route table. And every VPC has default entry in route table, so that traffic could flow.
+	88. Each subnet in a VPC will have a route table attached to it.
+	89. The subnet is public or private; we can check it with the help of the route table associated with it.
+	90. By default every subnet created inside a VPC is private subnet. Unless we put an entry of internet gateway in the route table.
+	91. If we want the resources present in VPC to communicate with the internet, there is an internet gateway should be attached with VPC. 
+	92. One VPC can have one internet gateway attached with it. Or one internet gateway can be attached with one VPC only.
+	93. Every subnet inside a VPC have a route table attached with it. To make that subnet public, there is need to attach the internet gateway to the route table of VPC.
+	94. To ping to the EC2 instance, there should be All-ICMP-IPv4 entry in the security group which is connected to the EC2 instance.
+	95. In Private Subnet only there is Inbound no outbound.
+	96. NAT Gateway : Network Address Translation : to allow resource in private subnet to connect to internet indirectly. 
+	97. Indirect is because only outbound allow to the internet no inbound to the resources.
+	98. NAT Gateway: It is a managed AWS service that allows instance within Private Subnet to access Internet.
+	99. We always create NAT Gateway in public subnet to gain access to internet connectivity. The traffic from private resources goes to the NAT gateway and then from NAT gateway to Internet gateway.
+	100. Due to allocation of Elastic IP address at the time of creating NAT gateway, the NAT gateway is chargeable.
+	101. Peering Connection : This connection is used to connect two or more VPCs. VPCs should have different CIDR assigned.
+	102. After creating Peering connections, we need to update the route table also for that peering connection.
+	103. VPC Endpoint :  Provides the connection between the resources present in the private subnet to the resources present in the internet using the private network not the internet gateway.
+	104. There are several types of VPC endpoint but we will use the Gateway Endpoint.
+	105. NACL is applied at the subnet level. NACL are stateless in nature, means there is need to define the inbound and outbound rule both. 
+	106. VPC peering is connecting two VPCs over the private network. One peering connections could be used to connect two VPCs only at a time.
+	107. These VPCs can be in same account, in different account, in same region, in different regions.
+	108. Public instance can be accessed from anywhere and the Private instance can be accessed within the network.
+	109. To make the peering connection possible the CIDR block of the VPCs should be different, otherwise the peering connection would be failed.
+	110. Virtualization: Creating separate logical machines from a physical machine.
+	111. With respect to infrastructure concept the world has accepted the concept of Immutability.
+	112. Application load balancer is used for the traffic HTTP or HTTPS traffic.
+	113. When the request is coming from the user, the load balancer will direct that request to the backend target. 
+	114. And these servers is grouped together as part of target.
+	115. LB is responsible for the health checks of the servers present in the target group.
+	116. Autoscaling deals with the horizontal scaling. Increasing or decreasing the number of servers as per the demand.
+	117. Custom AMI helps us to launch the template with the pre-installed configurations.
+	118. When we will delete the autoscaling groups the instances will automatically be deleted.
+	119. Static website is the website where the content is not changing frequently which is built with fixed in-built files.
+	120. If we use ACL, we need to manage access at bucket level and the object level separately. 
+	121. But at bucket policy level we can manage access at both simultaneously.
+	122. For every storage class in S3 there is minimum storage duration.
+	123. IAM Policy - To allow actions or deny the actions to AWS resources. OR a template written in JSON defining set of permissions an identity /entity that can perform actions in AWS.
+	124. Can customer edit the AWS managed policy ? - No
+	125. Inline Policy - it’s a one to one policy assigned to users. It's like an embedded policy that cannot assign to other users. It can be assigned to same user only for which it is created.
+	126. Principle of least privileges : Only grant that much access which is actually required.
+	127. We can create the separate access key and secret key for an IAM user and checked via AWS CLI.
+	128. IAM Role : It’s a secure way to interact with AWS services by granting temporary access.
+	129. Permission Boundary: It control the access, so that there could not be the misuse of permission. Outside of this boundary there is not allowed any permission to an entity.
+	130. Elastic IP : Static IP which doesn't change when system reboots. We will not be charged if the elastic IP is attached with the running EC2 instance.
+	131. CIDR : Classless inter domain routing. It’s a method of assigning IP addresses to the networks.
+	132. Eg: 10.0.0.0/24, Here 24 is netmask which helps us to calculate the IPv4 addresses.
+	133. VPC is a networking service, which provides logically isolated virtual network in AWS.
+	134. VPC is regional service.
+	135. A region is a collection of 3 or more availability zones.
+	136. Default VPC is created in every region as a part of account creation activity.
+	137. There is need of isolation in public and private resources.
+	138. Subnet : Logical partitions inside a VPC, Subset of VPC, Subset of CIDR range inside a VPC.
+	139. Can a subnet spans across multiple availability zones ? : NO
+	140. Two subnets can't have overlapping CIDR block.
+	141. Route table in a VPC defines the route.
+	142. Every VPC come up with the main route table.
+	143. Each subnet will have a route table attached to it.
+	144. By default when we create a VPC, only one main route table comes in the picture with VPC.
+	145. Each subnet inside a VPC has a route table attached with it.
+	146. By default every subnet is a private subnet, till the time we are not establishing a connection to the internet.
+	147. Principle in bucket means anyone can access the bucket if its given as *.
+	148. In ARN, * means to get access for all the objects in the bucket.
+	149. Public Subnet  Direct connectivity to the internet, both inbound and outbound.
+	150. Private Subnet : Indirect connectivity to the internet, no inbound only outbound.
+	151. NAT gateways is always created in public subnet to get the internet gateways.
+	152. VPC Peering : Connecting two VPCs over a private network.
+	153. VPC Peering is not transitive in nature.
+	154. Elastic IP is chargeable.
+	155. The Key Pair is region-specific.
+	
+========================================================================================================================
+
+Theory - 2
+
+	1. Databases: Collection of objects stored in a table in the form of rows & columns.
+	2. Relational Databases: A Collection of objects stored in a table in the form of rows and columns. In a relational database, the structure is defined first.
+	3. RDS: Relational Database Service. It’s an AWS-managed database service with fault tolerance, high availability, and scalability. These are all inbuilt.
+	4. On RDS, we can operate and run several databases like MongoDB, DynamoDB, etc.
+	5. Secret Manager: It’s a service in AWS used to securely manage credentials. And it will rotate the credentials automatically.
+	6. DynamoDB: Non-relational, fully managed, serverless, No-SQL, key-value pair, mini-second latency database service. It stores the unstructured data.
+	7. Relational Databases: Stores data in the form of rows and columns. It has a predefined schema. It scales vertically in terms of CPUs, RAM, etc.
+	8. Partition Key: This is used to determine the location in which the item will be stored.
+	9. Sort Key: will order the value with the same partition key. & it will provide another level of access to query.
+	10. Scan in DynamoDB retrieves all the items in the tables. It is less efficient than a query as it reads all the items in the table.
+	11. Query in DynamoDB retrieves the items based on the Partition Key and Sort Key.
+	12. On-demand backup is like manually triggering a backup of a table when it's needed.
+	13. Point-in-time recovery means taking the backup automatically. If any changes happen with the data, we can restore it up to the last 35 days.
+	14. Cloud 9 is an IDE in the AWS cloud.
+	15. Arora DB: It has multiple read & writer replicas. Read the replica and distribute the load to the original database. 
+	16. Aurora has very high availability & provides good performance also.
+	17. Redshift: It has two types, Cluster & Serverless.
+	18. Serverless: Everything is managed by AWS. We pay for only what we use.
+	19. Cluster: Everything is managed by us. We pay for all the infrastructure, even if we are not using anything.
+	20. Iac: Infrastructure as a code. It is Version controlled, Tested, and Maintained - along with application code, consistency, speed, etc.
+	21. Operational Excellence: Operations as a code.
+	22. CloudFormation in AWS is infrastructure as a code service. It is used in the AWS cloud. It's an application deployment service. 
+	23. By using CF we can code our infrastructure.
+	24. CF is a one-time investment. We can easily replicate the code or template across the regions. We can reuse the template here.
+	25. Terraform is also an IAC service but it is used in multi-cloud systems.
+	26. CloudFormation has certain terms Templates, Infrastructure, and software components. 
+	27. Stack: It's an identifier for CloudFormation. It contains all the resources provisioned as CF templates. 
+	28. Inside the stack there is a template where we deploy our resources.
+	29. All the resources which is provisioned as a cloud formation template, will be deleted as we delete the cloud formation stack.
+	30. Resources are a mandatory thing in the AWS Cloudformation template.
+	31. Drift Detection: it’s a feature in Stack that shows if there are any changes in the resources outside the cloud formation template.
+	32. Template in Cloudformation: It's like a format where we can code our infrastructure. Template supports two languages YAML & JSON.
+	33. Lambda: It's an event-driven service. It’s a fully managed AWS service where we don't need to manage the source.
+	34. SQS preserves the order of the messages. It’s a messaging service provided by the AWS.
+	35. Logs are like data or information that the applications generate.
+	36. IAM Roles is like temporary access that we provide to the users or groups.
+	37. IAM Users is a permanent users who require credentials to log into the AWS console.
+	38. Elastic Beanstalk is a service that helps us to deploy the web application on AWS. Without managing the infrastructure. We just need to provide some configurations and AWS will take care of everything.
+	39. Internal Load Balancer: The internal load balancer doesn't communicate over the Internet; it communicates inside the VPC only. An internal load balancer is assigned to a private subnet and does not have a public IP.
+	40. External Load Balancer: An External load balancer, or internet-facing load balancer, communicates over the internet.
+	41. Public IP is now chargeable in AWS.
+	42. One NAT Gateway can connect to multiple private subnets.
+	43. Data transfer to the cloud is free, but data transfer from the cloud is chargeable.
+	44. Data transfer between instances through public IP is chargeable (because it will go outside the internet). While from private IP is not chargeable.
+	45. Bastion Method: We create a public instance and via this public instance we connect to the private instance. 
+	46. In the Load Balancer, when we are mapping the subnets. Then we map the entire availability zones.
+	47. A Security group acts as a virtual firewall for our instance to control inbound and outbound rules. In the security group, we have only the Allowed choice.
+	48. NACLs stand for Network Access Control Lists: In this, we have the choice to Allow and Deny traffic.
+	49. In Distributed Application Architecture, the Frontend is going to communicate with my Backend and Database.
+	50. AWS Lambda is a PaaS. And it’s Stateless in nature.
+	51. AMI is an Amazon machine image that contains the basic template configuration required to launch the EC2 instance.
+	52. Baking AMI is the generation of a base image, which is used to create similar EC2 instances.
+	
+=================================================================================================================
+
+Theory - 3
+
+	1. Every stack is based on a template. A template is a JSON or YAML file that contains configuration information about the AWS resources you want to include in the stack.
+	2. AWS Glue is a serverless ETL engine.
+	3. SQS provides a fully managed message queuing service in AWS. 
+	4. SQS follows a base mechanism.
+	5. SNS works on the Pub-Sub model. When a publisher publishes a message to SNS, SNS will send the message to the subscriber.
+	6. Developers mainly use the API Gateway.
+	7. AWS CloudFront is a content delivery network service. & it delivers securely static and dynamic data globally with improved performance. Eg: Netflix, cable operator etc.
+	8. AWS Opsworks is a configuration management service.
+	9. Opsworks is configured as a code service.
+	10. CloudFormation is an infrastructure-as-a-code service.
+	11. Virtual Machines have Elastic Network Interface.
+	12. AWS Lambda is stateless in nature.
+	13. AWS Beanstalk is stateful in nature.
+	14. IAM is a Global Service. It works for all the regions.
+	15. Billing Alarm in CloudWatch is present only in the Virginia region.
+	16. Amazon Web Services offers Amazon RDS, a service that is managed completely by AWS, and also offers a wide range of database engines. 
+	17. Amazon RDS is a relational database management system along with the facilities of the AWS cloud platform.
+	18. We create an EC2 instance connect endpoint to connect the private instance.
+	19. Different ways to interact with AWS services are: AWS CLI, AWS SDK, AWS Management Console.
+	20. Elastic Beanstalk: It is a service that is used for deploying the web applications developed in programming languages like .NET, Java, PHP, etc.
+	21. We use FSX when we require a high Input Output rate.
+	22. CloudTrail is not enabled globally. CloudTrail cannot pass logs for real-time analysis.
+	23. CloudWatch basically monitors the local resources of the EC2 instances.
+	24. The Kind of traffic that is coming its way is specific to its workload.
+	25. The standby RDS instance cannot be launched in the same availability zone as the primary.
+	26. AMI is not available across the region.
+	27. Amazon EC2 costs are built on an hourly basis. And it can be launched on demand when needed.
+	28. AWS CloudFront is basically a content delivery network. It basically caches the application on the server of the nearest location so that accessibility could be faster and low latency.
+	29. EC2 provides on-demand, scalable compute capacity in AWS. 
+	30. AWS uses Xen-based type 1 hypervisor.
+	31. Security groups are stateful in nature.
+	32. Global accelerator provides a static IP address.
+	33. Global accelerator is not available in the free tier.
+
+==========================================================================================================================	
+		
+	
+	
+	
+	
+	
+	
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
